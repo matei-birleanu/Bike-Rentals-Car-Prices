@@ -1,0 +1,7 @@
+Model,MSE (mean±std),MAE (mean±std),R² (mean±std),Val MSE,Val MAE,Val R²,Hiperparametri
+Linear Regression,23847.6091±1327.4735,115.3442±3.4550,0.2536±0.0296,24955.9386,116.5625,0.2541,"{'positive': False, 'fit_intercept': True}"
+Random Forest,22966.8283±1015.4051,111.9750±3.0339,0.2805±0.0351,23834.4099,111.4488,0.2876,"{'bootstrap': True, 'max_depth': 25, 'max_features': 'log2', 'min_samples_leaf': 4, 'min_samples_split': 9, 'n_estimators': 464}"
+Gradient Boosting (SE),22639.6348±1142.5546,111.8477±3.2667,0.2911±0.0318,23640.5068,111.8869,0.2934,"{'learning_rate': np.float64(0.02150066050543819), 'max_depth': 3, 'max_features': 'log2', 'min_samples_leaf': 6, 'min_samples_split': 5, 'n_estimators': 346, 'subsample': np.float64(0.78966953163493)}"
+Gradient Boosting (Quantile),24524.6624±1209.4279,108.0671±2.9116,0.2322±0.0321,25676.6833,107.4657,0.2325,"{'alpha': np.float64(0.47558856828225443), 'learning_rate': np.float64(0.02961409533556649), 'max_depth': 7, 'max_features': 'log2', 'min_samples_leaf': 5, 'min_samples_split': 8, 'n_estimators': 276, 'subsample': np.float64(0.8783896824374792)}"
+SVR,23780.4874±1225.3218,107.7263±3.2521,0.2555±0.0315,25200.6588,107.8374,0.2468,"{'C': np.float64(33.8615171403628), 'degree': 2, 'epsilon': np.float64(0.08514552108646528), 'gamma': 'auto', 'kernel': 'rbf'}"
+Quantile Regressor,25766.4136±1308.4588,113.2506±3.0509,0.1938±0.0192,26893.5805,113.2980,0.1962,"{'alpha': np.float64(0.036150727231041735), 'quantile': np.float64(0.4951149721467477), 'solver': 'highs-ipm'}"
